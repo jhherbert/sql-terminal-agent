@@ -1,0 +1,28 @@
+{
+  "name": "sql-terminal-agent",
+  "version": "1.0.0",
+  "description": "Agente de IA que interpreta perguntas em linguagem natural, gera consultas SQL e analisa logs utilizando Node.js, Gemini e SQLite.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node src/testSQL.js"
+  },
+  "keywords": [
+    "nodejs",
+    "javascript",
+    "sqlite",
+    "gemini",
+    "artificial-intelligence",
+    "sql",
+    "logs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@google/genai": "^3.8.0",
+    "better-sqlite3": "^13.2.0",
+    "dotenv": "^18.0.10"
+  }
+}

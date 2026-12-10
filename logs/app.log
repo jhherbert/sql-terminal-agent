@@ -1,0 +1,6 @@
+{"timestamp":"2026-12-07T08:30:00","level":"INFO","service":"auth","message":"Usuário realizou login"}
+{"timestamp":"2026-12-07T08:35:00","level":"ERROR","service":"payment","message":"Falha ao processar pagamento"}
+{"timestamp":"2026-12-07T08:40:00","level":"INFO","service":"auth","message":"Usuário realizou logout"}
+{"timestamp":"2026-12-07T08:45:00","level":"ERROR","service":"database","message":"Conexão perdida"}
+{"timestamp":"2026-12-07T08:50:00","level":"WARNING","service":"payment","message":"Tempo de resposta elevado"}
+{"timestamp":"2026-12-07T09:00:00","level":"ERROR","service":"auth","message":"Falha na autenticação"}
